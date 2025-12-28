@@ -74,6 +74,10 @@ fun collection() {
         42 to "four",
     )
 
+    map1.forEach {
+        key, value -> println("$key = $value")
+    } // лямбда функции
+
     map1.get(42)
 
     val location1: Location = Location(12, 21)
